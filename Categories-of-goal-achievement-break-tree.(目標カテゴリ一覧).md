@@ -23,13 +23,13 @@
 <div style="text-indent: 30px;">General Sports, Martial Arts, Mountaineering etc...</div></dd>
  	<dd>＜Community (Join / Make)＞
 <div style="text-indent: 30px;">Launch and participate in circles and groups etc...</div></dd>
- 	<dd>＜プログラム・WEB系＞
+ 	<dd>＜Programing Web＞
 <div style="text-indent: 30px;">Programming Related, WEB Design etc ...</div></dd>
  	<dd>＜Horticulture / Agriculture＞
 <div style="text-indent: 30px;">Kitchen garden, bonsai, flowers, edible wildflowers etc ...</div></dd>
  	<dd>＜Auto sports (car, bike, ship)＞
 <div style="text-indent: 30px;">Car, bike, yacht, go kart etc ...</div></dd>
- 	<dd>＜Game / ゲーム系＞
+ 	<dd>＜Game＞
 <div style="text-indent: 30px;">Card games, Board games, TRPG, TV games</div></dd>
  	<dd>＜Gourmet, cooking＞
 <div style="text-indent: 30px;">Cooking, Eating, Drinking etc ...</div></dd>

@@ -107,5 +107,13 @@ Easy cooking recipe making, knob making etc ...</div></dd>
 <div style="text-indent: 30px;">実行の記録, 研究結果, まとめ etc ...</div></dd>
  	<dd>＜資格・免許: c＞
 <div style="text-indent: 30px;">TOEIC, 電気工事士, 中小企業診断士 etc ...</div></dd>
+ 	<dd>＜仕組み・ネットワーク(人脈): d＞
+<div style="text-indent: 30px;">会社, 人的ネットワーク, チーム同士の繋がり etc ...</div></dd>
+ 	<dd>＜コミニティ: e＞
+<div style="text-indent: 30px;">〜作成チーム, 社会人サークル, バンド etc ...</div></dd>
+ 	<dd>＜貯金・ポートフォリオ: f＞
+<div style="text-indent: 30px;">収益を上げるウェブサイト, 金融商品, 賃貸物件 etc ...</div></dd>
+ 	<dd>＜コレクション: g＞
+<div style="text-indent: 30px;">骨董品, フィギュア, 美術品 etc ...</div></dd>
 </dl>
 </div>

@@ -1,6 +1,6 @@
 <h2>Categories of goal achievement break tree(目標ブレークカテゴリ一覧)</h2>
 <div style="float: left; border: inset 5px #0000ff; margin: 3px;">
-<p style="">*** Category name : Category ID ***</p>
+<p style="">＜Category name : Category ID＞</p>
 <dl>
  	<dt>Lv0: Direction</dt>
  	<dd>＜Creation,Execution: 1＞

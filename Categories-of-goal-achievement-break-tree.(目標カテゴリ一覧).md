@@ -101,11 +101,11 @@ Easy cooking recipe making, knob making etc ...</div></dd>
 <div style="float: left; border: inset 5px #0000ff; margin: 3px;">
 <dl>
  	<dt>Lv2: 成果物カテゴリ(作成するもの)</dt>
- 	<dd>＜実物・制作物＞
+ 	<dd>＜実物・制作物: a＞
 <div style="text-indent: 30px;">作成物, 目的のもの, 実行結果</div></dd>
- 	<dd>＜日記・ノート・ドキュメント＞
+ 	<dd>＜日記・ノート・ドキュメント: b＞
 <div style="text-indent: 30px;">実行の記録, 研究結果, まとめ etc ...</div></dd>
- 	<dd>＜資格・免許＞
+ 	<dd>＜資格・免許: c＞
 <div style="text-indent: 30px;">TOEIC, 電気工事士, 中小企業診断士 etc ...</div></dd>
 </dl>
 </div>

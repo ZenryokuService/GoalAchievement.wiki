@@ -14,7 +14,7 @@
 <div style="float: left; border: inset 5px #0000ff; margin: 3px;">
 <dl>
  	<dt>Lv1: Execution category (target action)</dt>
- 	<dd>＜Design art: A＞
+ 	<dd>＜Design art story: A＞
 <div style="text-indent: 30px;">Painting, sculpture, illustration, creation of cartoon</div></dd>
  	<dd>＜Music: B＞
 <div style="text-indent: 30px;">Bands, concert appearances, instruments and songs</div></dd>
@@ -70,7 +70,7 @@ Easy cooking recipe making, knob making etc ...</div></dd>
 <div style="float: left; border: inset 5px #0000ff; margin: 3px;">
 <dl>
  	<dt>Lv1: 実行カテゴリ(目標行動)</dt>
- 	<dd>＜デザイン・アート系: A＞
+ 	<dd>＜デザイン・アート・小説: A＞
 <div style="text-indent: 30px;">絵画, 彫刻, イラスト, 漫画 etcの作成</div></dd>
  	<dd>＜音楽系: B＞
 <div style="text-indent: 30px;">バンド, コンサート出演、楽器や歌 etc...をやる</div></dd>
